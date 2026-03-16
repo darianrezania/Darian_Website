@@ -10,13 +10,13 @@ header {
     background: #1d3557;
     color: white;
     text-align: center;
-    padding: 28px 20px;
+    padding: 26px 20px;
 }
 
 h1 {
     font-family: "Playfair Display", serif;
-    font-size: 2.3rem;
-    margin-bottom: 12px;
+    font-size: 3.3rem;
+    margin-bottom: 14px;
 }
 
 h2 {
@@ -25,7 +25,7 @@ h2 {
 }
 
 nav {
-    margin-top: 8px;
+    margin-top: 10px;
 }
 
 nav a {
@@ -40,16 +40,16 @@ nav a:hover {
 }
 
 .container {
-    max-width: 900px;
-    margin: 32px auto;
+    max-width: 800px;
+    margin: 30px auto;
     padding: 0 20px;
 }
 
 .card {
     background: white;
-    padding: 28px;
-    margin-bottom: 24px;
-    border-radius: 14px;
+    padding: 30px;
+    margin-bottom: 28px;
+    border-radius: 18px;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
 }
 
